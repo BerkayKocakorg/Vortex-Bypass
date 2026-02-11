@@ -1,0 +1,20 @@
+{
+    "appName": {
+        "message": "Vortex Bypass"
+    },
+    "appDesc": {
+        "message": "Reklam duvarlarını aşar ve doğrudan linki bulur."
+    },
+    "solveBtn": {
+        "message": "HEDEFİ ÇÖZ"
+    },
+    "reportBtn": {
+        "message": "⚠️ BU SİTE ÇALIŞMIYOR"
+    },
+    "coffeeBtn": {
+        "message": "☕ Geliştiriciye bir kahve ısmarla"
+    },
+    "placeholder": {
+        "message": "URL'yi buraya bırakın..."
+    }
+}

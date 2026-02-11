@@ -1,0 +1,20 @@
+{
+    "appName": {
+        "message": "Vortex Bypass"
+    },
+    "appDesc": {
+        "message": "Bypass ad-walls and find the direct link."
+    },
+    "solveBtn": {
+        "message": "SOLVE TARGET"
+    },
+    "reportBtn": {
+        "message": "⚠️ SITE NOT WORKING"
+    },
+    "coffeeBtn": {
+        "message": "☕ Buy the developer a coffee"
+    },
+    "placeholder": {
+        "message": "Drop URL here..."
+    }
+}
